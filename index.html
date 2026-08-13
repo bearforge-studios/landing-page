@@ -1,42 +1,130 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Bearforge Studios</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Mona+Sans:wdth,wght@75..125,200..900&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Mona+Sans:wdth,wght@75..125,200..900&display=swap"
+        rel="stylesheet"
+    >
+
+    <style>
+        :root {
+            --background: #faf9f6;
+            --text: #252525;
+            --muted: #777;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+
+            background: var(--background);
+            color: var(--text);
+
+            font-family: "Mona Sans", sans-serif;
+        }
+
+        .page {
+            min-height: 100vh;
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 4rem 2rem;
+
+            display: flex;
+            flex-direction: column;
+        }
+
+        main {
+            flex: 1;
+
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .logo {
+            margin: 0;
+
+            font-size: clamp(3rem, 8vw, 6rem);
+            line-height: 0.85;
+            letter-spacing: -0.04em;
+            white-space: nowrap;
+        }
+
+        .bearforge {
+            font-weight: 900;
+        }
+
+        .studios {
+            font-weight: 450;
+        }
+
+        .tagline {
+            margin: 2rem 0 0;
+
+            font-size: 1.25rem;
+            color: var(--muted);
+        }
+
+        footer {
+            display: flex;
+            justify-content: space-between;
+            gap: 2rem;
+
+            padding-top: 2rem;
+            border-top: 1px solid #ddd;
+
+            font-size: 0.875rem;
+            color: var(--muted);
+        }
+
+        footer a {
+            color: inherit;
+        }
+
+        @media (max-width: 600px) {
+            .page {
+                padding: 2rem 1.25rem;
+            }
+
+            footer {
+                flex-direction: column;
+                gap: 0.5rem;
+            }
+        }
+    </style>
 </head>
-<style>
-    .logo {
-        font-family: "Mona Sans", sans-serif;
-        font-optical-sizing: auto;
-        font-stretch: 125%;
-        font-variation-settings: "wdth" 125;
 
-        font-size: 4rem;
-        line-height: 0.85;
-        white-space: nowrap;
-    }
-
-    .bearforge {
-        font-weight: 900;
-    }
-
-    .studios {
-        font-weight: 450;
-    }
-</style>
 <body>
-    <h1 class="logo">
-        <span class="bearforge">Bearforge</span><span class="studios"> Studios</span>
-    </h1>
-    <p>Worlds lovingly made by paw and slathered in jam.</p>
+    <div class="page">
+        <main>
+            <h1 class="logo">
+                <span class="bearforge">Bearforge</span>
+                <span class="studios"> Studios</span>
+            </h1>
 
-    <footer>
-        <span>Coming soon</span>
-        <span>&copy; 2026 Bearforge Studios</span>
-        <span><a href="mailto:hello@bearforge.studio">hello@bearforge.studio</a></span>
-    </footer>
+            <p class="tagline">
+                Worlds lovingly made by paw and slathered in jam.
+            </p>
+        </main>
+
+        <footer>
+            <span>Coming soon</span>
+            <span>&copy; 2026 Bearforge Studios</span>
+            <a href="mailto:hello@bearforgestudios.com">
+                hello@bearforgestudios.com
+            </a>
+        </footer>
+    </div>
 </body>
 </html>
